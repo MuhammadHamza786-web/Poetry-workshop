@@ -1,0 +1,52 @@
+.heading {
+    text-transform: capitalize;
+    font-family: sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+
+}
+
+tr,
+td,
+th {
+    border: 2px solid #000000;
+    background-color: #7fffd4;
+    padding: 15px;
+    text-align: center;
+}
+
+thead th {
+    border: 2px solid #000000;
+    padding: 15px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #3691a1;
+    empty-cells: show;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+fieldset {
+    width: 400px;
+    border-color: #000000;
+    margin-top: 20px;
+    height: 150px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+legend {
+    font-style: italic;
+}
+
+input {
+    margin-top: 15px;
+    margin-left: 60px;
+}
+
+select {
+    margin-top: 15px;
+    margin-left: 10px;
+}
